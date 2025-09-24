@@ -13,7 +13,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             StudyCaseComposeTheme {
                 // Memilih halaman yang akan ditampilkan
-                RegistrationScreen() // Ganti dengan LoginScreen() untuk menampilkan halaman login
+                LoginScreen() // Ganti dengan LoginScreen() untuk menampilkan halaman login
             }
         }
     }
