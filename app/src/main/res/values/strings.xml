@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Study Case Compose</string>
+    <string name="title_activity_registration_screen">RegistrationScreen</string>
+</resources>
